@@ -1,0 +1,23 @@
+# Build outputs
+/build/
+/out/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.dll
+*.exe
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+*.zip
+gate_test
+# IDE and user files
+.vs/
+.vscode/
+*.user
+*.suo
+controller.cfg
